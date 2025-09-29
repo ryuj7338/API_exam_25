@@ -89,4 +89,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
     fetchPoi(coords.x, coords.y, 5000, keyword);
   });
+  
 });
